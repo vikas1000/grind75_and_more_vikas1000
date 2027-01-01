@@ -35,9 +35,14 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0278-first-bad-version) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Matrix
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0074-search-a-2d-matrix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
