@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0001-two-sum) |
+| [0074-search-a-2d-matrix](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0074-search-a-2d-matrix) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Hash Table
 |  |
@@ -33,5 +34,10 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0074-search-a-2d-matrix) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0744-find-smallest-letter-greater-than-target) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/vikas1000/grind75_and_more_vikas1000/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
